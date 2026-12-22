@@ -199,3 +199,4 @@ Automated integration tests (Steps 2–10) were executed against an isolated tem
 5. **Fan Chat & Moderation (3 min):** shared REST + Socket.IO service, sliding-window `5/10s` rate limiter, duplicate prevention, baseline + Gemini moderation returning `422` / `chat:error`.
 6. **Grounded AI Commentary & Ask the Match (2 min):** non-blocking `setImmediate` commentary with hallucination checks and `ball:commentary` updates; Ask Match strictly grounded in `Match` + active-cycle `Ball` facts with explicit refusals and safe fallbacks.
 7. **Production Scaling & Next Steps (2 min):** Redis adapter & distributed rate limits/leader lock, MongoDB replica set transactions, Next.js 16 upgrade, automated CI/E2E browser tests.
+# krikbuzz-live-ai
