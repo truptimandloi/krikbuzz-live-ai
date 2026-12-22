@@ -139,10 +139,3 @@ krikbuzz-live-ai/
 
 ---
 
-## 👩‍💻 Author
-
-**Trupti Mandloi**
-
-B.Tech CSE (Data Science)
-
-IPS Academy, Indore
