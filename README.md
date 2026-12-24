@@ -2,7 +2,8 @@
 
 A real-time cricket application built with **Next.js, Node.js, Express, MongoDB, Socket.IO, and Gemini AI**. It provides live score updates, AI commentary, fan chat, over predictions, leaderboard, and real-time WebSocket communication.
 
----
+---  
+**Live link** https://krikbuzz-live-ai.vercel.app/
 
 ## ✨ Features
 
